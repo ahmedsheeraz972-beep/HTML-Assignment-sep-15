@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rowspan and Colspan Tables</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background-color: cadetblue;
+            color: white;
+        }
+        table {
+            border: 5px solid black;
+            margin: 20px auto;
+            text-align: center;
+        }
+        th, td {
+            border: 1px solid #000;
+            padding: 8px 15px;
+        }
+        h2 {
+            margin-top: 40px;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Using Rows Span</h2>
+    <table>
+        <tr>
+            <td rowspan="3">User Info</td>
+            <td>1</td>
+            <td>Sheeraz Ahmed</td>
+            <td>sheerazahmed@gmail.com</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Muhammad Hasnain</td>
+            <td>muhammadhasnain@gmail.com</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Sadam Hussain</td>
+            <td>sadamhussain@gmail.com</td>
+        </tr>
+    </table>
+
+    <h2>Using Colspan</h2>
+    <table>
+        <tr>
+            <th colspan="3">User Info</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Sheeraz Ahmed</td>
+            <td>sheerazahmed@gmail.com</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Muhammad Hasnain</td>
+            <td>muhammadhasnain@gmail.com</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Sadam Hussain</td>
+            <td>sadamhussain@gmail.com</td>
+        </tr>
+    </table>
+
+    <h2>Fruit Juice Drinks And Meals</h2>
+    <table>
+        <tr>
+            <td rowspan="2"></td>
+            <th colspan="3">Fruit Juice Drinks</th>
+        </tr>
+        <tr>
+            <th>Apple</th>
+            <th>Orange</th>
+            <th>ScrewDriver</th>
+        </tr>
+        <tr>
+            <th>Breakfast</th>
+            <td>0</td>
+            <td>1</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th>Lunch</th>
+            <td>1</td>
+            <td>0</td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <th>Dinner</th>
+            <td>0</td>
+            <td>0</td>
+            <td>1</td>
+        </tr>
+    </table>
+
+</body>
+</html>
